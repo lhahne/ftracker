@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FlowTrack — Cloudflare Ready</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <nav class="nav">
+          <div class="brand">FlowTrack</div>
+          <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#demo">Demo</a>
+          <a class="nav-link" href="#cta">Deploy</a>
+        </nav>
+        <div class="hero-content">
+          <div>
+            <p class="eyebrow">Cloudflare-ready productivity</p>
+            <h1>Keep your daily focus flowing.</h1>
+            <p class="hero-copy">
+              FlowTrack is a lightweight habit and task tracker you can deploy to Cloudflare Pages in
+              minutes. Track streaks, set priorities, and ship updates fast.
+            </p>
+            <div class="hero-actions">
+              <button id="add-task" class="button primary">Add focus task</button>
+              <button id="reset-tasks" class="button ghost">Reset</button>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <span class="stat" id="task-count">0</span>
+                <span class="stat-label">tasks planned</span>
+              </div>
+              <div>
+                <span class="stat" id="streak-count">0</span>
+                <span class="stat-label">day streak</span>
+              </div>
+            </div>
+          </div>
+          <div class="card" id="demo">
+            <h2>Today&apos;s focus</h2>
+            <p class="muted">Click a task to mark it complete.</p>
+            <ul id="task-list" class="task-list"></ul>
+            <div class="card-footer">
+              <span class="badge" id="completion-rate">0% complete</span>
+              <span class="badge secondary" id="next-review">Next review: —</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section id="features" class="features">
+        <div class="feature">
+          <h3>Deploy in one click</h3>
+          <p>Static HTML, CSS, and JavaScript — perfect for Cloudflare Pages.</p>
+        </div>
+        <div class="feature">
+          <h3>Runs offline</h3>
+          <p>Tasks are stored in localStorage so your focus list is always nearby.</p>
+        </div>
+        <div class="feature">
+          <h3>Customizable</h3>
+          <p>Swap colors, add analytics, or connect to a worker when you&apos;re ready.</p>
+        </div>
+      </section>
+
+      <section id="cta" class="cta">
+        <h2>Ready to deploy?</h2>
+        <p>Upload this folder to Cloudflare Pages and start tracking today.</p>
+        <a class="button primary" href="https://pages.cloudflare.com/">Deploy to Cloudflare</a>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
